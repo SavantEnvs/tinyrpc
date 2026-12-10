@@ -1,0 +1,9 @@
+project: savantenvs/tinyrpc
+target: fuzz-http-codec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-http-codec/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_codec
+    libfuzzer: true
+    timeout: 5
