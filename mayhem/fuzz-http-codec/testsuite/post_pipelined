@@ -1,0 +1,6 @@
+POST http://h.example/api/echo?x=1 HTTP/1.0
+Content-Type:text/plain
+Content-Length:5
+
+helloGET / HTTP/1.1
+

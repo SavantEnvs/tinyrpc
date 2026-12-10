@@ -1,0 +1,9 @@
+project: savantenvs/tinyrpc
+target: fuzz-ftp-session
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ftp-session/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ftp_session
+    libfuzzer: true
+    timeout: 5

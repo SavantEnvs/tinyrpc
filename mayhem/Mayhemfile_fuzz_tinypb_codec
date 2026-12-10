@@ -1,0 +1,9 @@
+project: savantenvs/tinyrpc
+target: fuzz-tinypb-codec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-tinypb-codec/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tinypb_codec
+    libfuzzer: true
+    timeout: 5

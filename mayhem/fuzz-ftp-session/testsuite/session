@@ -1,0 +1,17 @@
+USER alice
+PASS x
+PWD
+CWD pub
+CDUP
+SIZE readme.txt
+TYPE I
+SYST
+FEAT
+OPTS UTF8 ON
+PORT 127,0,0,1,4,1
+MKD new
+RNTO a
+DELE readme.txt
+RMD pub
+NOOP
+QUIT
